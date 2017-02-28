@@ -9,8 +9,11 @@
 - [ ] Condition
 - new resources will be added to the plan once the above are finished
 
-# Technical 
-- [ ] Figure out how to link a [code](http://www.hl7.org/fhir/datatypes.html#code)  - whether as a stand-alone field or inside [Coding](http://www.hl7.org/fhir/datatypes.html#Coding) or [CodeableConcept](http://www.hl7.org/fhir/datatypes.html#CodeableConcept) Element - to the corresponding [ValueSet](http://www.hl7.org/fhir/valueset.html) to return an ENUM field for example.
-- [ ] Figure out how to handle [references](http://www.hl7.org/fhir/references.html#Reference) and add reference type restriction as defined in FHIR
-- Please let me know if there is something going the wrong way in my implementation, Any help guidance will be appreciated
+# Structure definition parser
+The structure definition parser is located [here](). it handles generating GraphQL and Mongoose schema from a structure definition json file. 
+Here are the features for it waiting to be added.
+- [ ] handling binding for Valuesets as defined [here](http://www.hl7.org/implement/standards/fhir/profiling.html#binding)
+- [ ] adding reference type restriction for reference fields
+- [ ] handling [constraints](http://www.hl7.org/implement/standards/fhir/elementdefinition-definitions.html#ElementDefinition.constraint)
+
 
